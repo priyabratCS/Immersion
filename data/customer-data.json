@@ -1,0 +1,304 @@
+{
+  "customers": [
+    {
+      "id": "C001",
+      "email": "john.doe@email.com",
+      "phone": "+1-555-0101",
+      "name": "John Doe",
+      "loyaltyTier": "Gold",
+      "totalSpent": 12500,
+      "totalOrders": 45,
+      "lastPurchaseDate": "2024-01-15",
+      "preferences": ["Electronics", "Home & Garden"],
+      "browsingHistory": [
+        {
+          "productId": "P123",
+          "productName": "Wireless Headphones",
+          "category": "Electronics",
+          "viewedAt": "2024-01-14T10:30:00Z",
+          "addedToCart": true,
+          "purchased": false
+        },
+        {
+          "productId": "P456",
+          "productName": "Smart Watch",
+          "category": "Electronics",
+          "viewedAt": "2024-01-13T14:20:00Z",
+          "addedToCart": false,
+          "purchased": false
+        }
+      ],
+      "cartItems": [
+        {
+          "productId": "P123",
+          "productName": "Wireless Headphones",
+          "price": 199.99,
+          "addedAt": "2024-01-14T10:35:00Z"
+        }
+      ],
+      "purchaseHistory": [
+        {
+          "orderId": "O001",
+          "date": "2024-01-10",
+          "total": 450.00,
+          "items": 3,
+          "status": "delivered"
+        },
+        {
+          "orderId": "O002",
+          "date": "2024-01-05",
+          "total": 320.50,
+          "items": 2,
+          "status": "delivered"
+        }
+      ],
+      "returns": [
+        {
+          "orderId": "O003",
+          "productId": "P789",
+          "productName": "Running Shoes",
+          "reason": "Size mismatch",
+          "date": "2024-01-08"
+        }
+      ],
+      "discountSensitivity": "High",
+      "channel": "Online",
+      "shoppingMode": "online",
+      "onlineShoppingFrequency": 45
+    },
+    {
+      "id": "C002",
+      "email": "jane.smith@email.com",
+      "phone": "+1-555-0102",
+      "name": "Jane Smith",
+      "loyaltyTier": "Platinum",
+      "totalSpent": 28000,
+      "totalOrders": 78,
+      "lastPurchaseDate": "2024-01-16",
+      "preferences": ["Fashion", "Beauty"],
+      "browsingHistory": [
+        {
+          "productId": "P234",
+          "productName": "Designer Handbag",
+          "category": "Fashion",
+          "viewedAt": "2024-01-16T09:15:00Z",
+          "addedToCart": true,
+          "purchased": true
+        }
+      ],
+      "cartItems": [],
+      "purchaseHistory": [
+        {
+          "orderId": "O004",
+          "date": "2024-01-16",
+          "total": 850.00,
+          "items": 1,
+          "status": "shipped"
+        }
+      ],
+      "returns": [],
+      "discountSensitivity": "Medium",
+      "channel": "Online",
+      "shoppingMode": "online",
+      "onlineShoppingFrequency": 78
+    },
+    {
+      "id": "C003",
+      "email": "mike.johnson@email.com",
+      "phone": "+1-555-0103",
+      "name": "Mike Johnson",
+      "loyaltyTier": "Silver",
+      "totalSpent": 3500,
+      "totalOrders": 12,
+      "lastPurchaseDate": "2024-01-12",
+      "preferences": ["Sports", "Outdoor"],
+      "browsingHistory": [],
+      "cartItems": [],
+      "purchaseHistory": [
+        {
+          "orderId": "O005",
+          "date": "2024-01-12",
+          "total": 280.00,
+          "items": 2,
+          "status": "delivered"
+        }
+      ],
+      "returns": [],
+      "discountSensitivity": "Low",
+      "channel": "Store",
+      "shoppingMode": "offline",
+      "onlineShoppingFrequency": 0
+    },
+    {
+      "id": "C004",
+      "email": "sarah.williams@email.com",
+      "phone": "+1-555-0104",
+      "name": "Sarah Williams",
+      "loyaltyTier": "Bronze",
+      "totalSpent": 800,
+      "totalOrders": 3,
+      "lastPurchaseDate": "2023-12-20",
+      "preferences": ["Home & Garden"],
+      "browsingHistory": [
+        {
+          "productId": "P567",
+          "productName": "Garden Tools Set",
+          "category": "Home & Garden",
+          "viewedAt": "2024-01-15T11:00:00Z",
+          "addedToCart": true,
+          "purchased": false
+        }
+      ],
+      "cartItems": [
+        {
+          "productId": "P567",
+          "productName": "Garden Tools Set",
+          "price": 89.99,
+          "addedAt": "2024-01-15T11:05:00Z"
+        }
+      ],
+      "purchaseHistory": [
+        {
+          "orderId": "O006",
+          "date": "2023-12-20",
+          "total": 150.00,
+          "items": 1,
+          "status": "delivered"
+        }
+      ],
+      "returns": [],
+      "discountSensitivity": "High",
+      "channel": "Online",
+      "shoppingMode": "online",
+      "onlineShoppingFrequency": 3
+    },
+    {
+      "id": "C005",
+      "email": "david.brown@email.com",
+      "phone": "+1-555-0105",
+      "name": "David Brown",
+      "loyaltyTier": "Gold",
+      "totalSpent": 15200,
+      "totalOrders": 52,
+      "lastPurchaseDate": "2024-01-14",
+      "preferences": ["Electronics", "Gaming"],
+      "browsingHistory": [],
+      "cartItems": [],
+      "purchaseHistory": [
+        {
+          "orderId": "O007",
+          "date": "2024-01-14",
+          "total": 1200.00,
+          "items": 1,
+          "status": "delivered"
+        }
+      ],
+      "returns": [
+        {
+          "orderId": "O008",
+          "productId": "P890",
+          "productName": "Gaming Mouse",
+          "reason": "Defective",
+          "date": "2024-01-10"
+        }
+      ],
+      "discountSensitivity": "Medium",
+      "channel": "Online",
+      "shoppingMode": "online",
+      "onlineShoppingFrequency": 52
+    },
+    {
+      "id": "C006",
+      "email": "customer@email.com",
+      "phone": "+1-555-0106",
+      "name": "Alex Customer",
+      "loyaltyTier": "Bronze",
+      "totalSpent": 1200,
+      "totalOrders": 5,
+      "lastPurchaseDate": "2024-01-10",
+      "preferences": ["Electronics", "Home & Garden"],
+      "browsingHistory": [
+        {
+          "productId": "P123",
+          "productName": "Wireless Headphones",
+          "category": "Electronics",
+          "viewedAt": "2024-01-15T10:30:00Z",
+          "addedToCart": true,
+          "purchased": false
+        }
+      ],
+      "cartItems": [
+        {
+          "productId": "P123",
+          "productName": "Wireless Headphones",
+          "price": 199.99,
+          "addedAt": "2024-01-15T10:35:00Z"
+        }
+      ],
+      "purchaseHistory": [
+        {
+          "orderId": "O009",
+          "date": "2024-01-10",
+          "total": 350.00,
+          "items": 2,
+          "status": "delivered",
+          "channel": "Store"
+        },
+        {
+          "orderId": "O010",
+          "date": "2023-12-15",
+          "total": 280.00,
+          "items": 1,
+          "status": "delivered",
+          "channel": "Store"
+        }
+      ],
+      "returns": [],
+      "discountSensitivity": "High",
+      "channel": "Store",
+      "shoppingMode": "offline",
+      "onlineShoppingFrequency": 0
+    }
+  ],
+  "metrics": {
+    "overallConversionRate": 3.2,
+    "previousWeekConversionRate": 3.8,
+    "conversionTrend": "down",
+    "cartAbandonmentRate": 68.5,
+    "repeatPurchaseRate": 42.3,
+    "averageOrderValue": 185.50,
+    "onlineConversionRate": 2.8,
+    "storeConversionRate": 4.1,
+    "returnRate": 8.2,
+    "returnReasons": {
+      "Size mismatch": 35,
+      "Defective": 25,
+      "Not as described": 20,
+      "Changed mind": 15,
+      "Quality issues": 5
+    },
+    "discountSensitivity": {
+      "High": 45,
+      "Medium": 35,
+      "Low": 20
+    },
+    "browsingVsBuyingGap": 12.5,
+    "categoryReturnRates": {
+      "Electronics": 6.5,
+      "Fashion": 12.3,
+      "Home & Garden": 4.8,
+      "Sports": 9.2
+    },
+    "campaigns": {
+      "Summer Sale 2024": 4.2,
+      "New Arrivals Campaign": 3.8,
+      "Flash Sale Weekend": 5.1,
+      "Loyalty Rewards Program": 3.5,
+      "Holiday Special 2023": 4.7,
+      "Back to School": 3.9,
+      "Black Friday Sale": 6.2,
+      "Winter Clearance": 4.1
+    }
+  }
+}
+

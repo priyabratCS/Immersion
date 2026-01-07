@@ -1,0 +1,195 @@
+{
+  "employees": [
+    {
+      "id": "E001",
+      "name": "Alice Johnson",
+      "role": "Store Manager",
+      "department": "Operations",
+      "store": "Downtown Store",
+      "region": "North",
+      "hireDate": "2022-03-15",
+      "status": "active",
+      "trainingCompleted": {
+        "newSystem": true,
+        "customerService": true,
+        "inventoryManagement": true
+      },
+      "schedulePredictability": 0.85,
+      "stressLevel": "Medium",
+      "customerComplaints": 2,
+      "performanceScore": 4.2
+    },
+    {
+      "id": "E002",
+      "name": "Bob Martinez",
+      "role": "Sales Associate",
+      "department": "Sales",
+      "store": "Mall Location",
+      "region": "South",
+      "hireDate": "2023-06-10",
+      "status": "active",
+      "trainingCompleted": {
+        "newSystem": false,
+        "customerService": true,
+        "inventoryManagement": false
+      },
+      "schedulePredictability": 0.65,
+      "stressLevel": "High",
+      "customerComplaints": 5,
+      "performanceScore": 3.5
+    },
+    {
+      "id": "E003",
+      "name": "Carol White",
+      "role": "HR Manager",
+      "department": "HR",
+      "store": "Corporate",
+      "region": "Central",
+      "hireDate": "2021-01-20",
+      "status": "active",
+      "trainingCompleted": {
+        "newSystem": true,
+        "customerService": true,
+        "inventoryManagement": true
+      },
+      "schedulePredictability": 0.95,
+      "stressLevel": "Low",
+      "customerComplaints": 0,
+      "performanceScore": 4.8
+    },
+    {
+      "id": "E004",
+      "name": "David Chen",
+      "role": "Sales Associate",
+      "department": "Sales",
+      "store": "Downtown Store",
+      "region": "North",
+      "hireDate": "2023-09-05",
+      "status": "active",
+      "trainingCompleted": {
+        "newSystem": false,
+        "customerService": false,
+        "inventoryManagement": false
+      },
+      "schedulePredictability": 0.55,
+      "stressLevel": "High",
+      "customerComplaints": 8,
+      "performanceScore": 2.8
+    },
+    {
+      "id": "E005",
+      "name": "Emma Davis",
+      "role": "Operations Manager",
+      "department": "Operations",
+      "store": "Warehouse",
+      "region": "East",
+      "hireDate": "2020-11-12",
+      "status": "active",
+      "trainingCompleted": {
+        "newSystem": true,
+        "customerService": true,
+        "inventoryManagement": true
+      },
+      "schedulePredictability": 0.90,
+      "stressLevel": "Medium",
+      "customerComplaints": 1,
+      "performanceScore": 4.5
+    },
+    {
+      "id": "E006",
+      "name": "Frank Wilson",
+      "role": "Sales Associate",
+      "department": "Sales",
+      "store": "Mall Location",
+      "region": "South",
+      "hireDate": "2022-08-20",
+      "status": "left",
+      "terminationDate": "2024-01-10",
+      "trainingCompleted": {
+        "newSystem": false,
+        "customerService": true,
+        "inventoryManagement": false
+      },
+      "schedulePredictability": 0.60,
+      "stressLevel": "High",
+      "customerComplaints": 12,
+      "performanceScore": 2.5
+    },
+    {
+      "id": "E007",
+      "name": "Grace Lee",
+      "role": "Marketing Specialist",
+      "department": "Marketing",
+      "store": "Corporate",
+      "region": "Central",
+      "hireDate": "2023-02-14",
+      "status": "active",
+      "trainingCompleted": {
+        "newSystem": true,
+        "customerService": false,
+        "inventoryManagement": false
+      },
+      "schedulePredictability": 0.80,
+      "stressLevel": "Low",
+      "customerComplaints": 0,
+      "performanceScore": 4.3
+    },
+    {
+      "id": "E008",
+      "name": "Henry Brown",
+      "role": "Sales Associate",
+      "department": "Sales",
+      "store": "Downtown Store",
+      "region": "North",
+      "hireDate": "2023-11-01",
+      "status": "active",
+      "trainingCompleted": {
+        "newSystem": false,
+        "customerService": false,
+        "inventoryManagement": false
+      },
+      "schedulePredictability": 0.50,
+      "stressLevel": "High",
+      "customerComplaints": 6,
+      "performanceScore": 3.0
+    }
+  ],
+  "metrics": {
+    "totalEmployees": 8,
+    "activeEmployees": 7,
+    "turnoverRate": 12.5,
+    "previousQuarterTurnoverRate": 8.3,
+    "turnoverTrend": "up",
+    "averageTrainingCompletion": 0.65,
+    "trainingGaps": {
+      "newSystem": 4,
+      "customerService": 2,
+      "inventoryManagement": 4
+    },
+    "averageSchedulePredictability": 0.72,
+    "highStressEmployees": 4,
+    "customerComplaintsLinkedToStaff": 34,
+    "turnoverByRole": {
+      "Sales Associate": 25.0,
+      "Store Manager": 0.0,
+      "Operations Manager": 0.0,
+      "HR Manager": 0.0,
+      "Marketing Specialist": 0.0
+    },
+    "turnoverByRegion": {
+      "North": 0.0,
+      "South": 33.3,
+      "East": 0.0,
+      "Central": 0.0
+    },
+    "turnoverByStore": {
+      "Downtown Store": 0.0,
+      "Mall Location": 50.0,
+      "Warehouse": 0.0,
+      "Corporate": 0.0
+    },
+    "engagementScore": 68,
+    "employeeStressVsCXCorrelation": 0.78
+  }
+}
+
